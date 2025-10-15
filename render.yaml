@@ -1,0 +1,14 @@
+version: 2
+services:
+  - type: web
+    name: davinci-credit-gateway
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_KEY
+        value: davinci_admin_2025
+    autoDeploy: true
